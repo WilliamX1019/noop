@@ -173,7 +173,7 @@ export function stripImages(line: string): string {
 }
 
 /** A run that died before reaching the provider — no tokens spent, no tool ran, so it is safe to spawn again. */
-const UNREACHABLE = /Can't reach the API server|connection_failed|ENOTFOUND|EAI_AGAIN|ECONNREFUSED|ECONNRESET|ETIMEDOUT|getaddrinfo/i;
+const UNREACHABLE = /Can't reach the API server|workspace routing discovery failed|connection_failed|ENOTFOUND|EAI_AGAIN|ECONNREFUSED|ECONNRESET|ETIMEDOUT|getaddrinfo/i;
 
 /** Marker runAgent appends when it stopped a run that went quiet (see stall_minutes). */
 export const STALLED = "\n[stalled]";
